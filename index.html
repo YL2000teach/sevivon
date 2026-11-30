@@ -160,8 +160,8 @@ button:disabled{opacity:.5;cursor:default}
         <ul class="meaning">
           <li><span class="cw"><b>נ</b>תון</span></li>
           <li><span class="cw"><b>ג</b>רף</span></li>
-          <li><span class="cw"><b>פ</b>ונקציות</span></li>
           <li><span class="cw"><b>ה</b>יסטוגרמה</span></li>
+          <li><span class="cw"><b>פ</b>ונקציות</span></li>
         </ul>
       </div>
     </div>
@@ -280,7 +280,7 @@ function showLegend(){
   else if(!QS.length)lead='עדיין אין שאלות במאגר. אפשר להוסיף אותן בלשונית "עריכת שאלות" למטה.';
   p.append(el('div',{class:'msg',text:lead}));
   const ul=el('ul',{class:'legend'});
-  for(const f of ['נ','ג','פ','ה'])ul.append(el('li',{},cw(f)));
+  for(const f of ['נ','ג','ה','פ'])ul.append(el('li',{},cw(f)));
   p.append(ul);
 }
 function showMessage(title,sub){
